@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Gaurang</h1>
-<h3 align="center">a CS student at Northeastern University, SWE Intern at Etsy and Co-Founder of AloAngels</h3>
+<h3 align="center">A CS student at Northeastern University, SWE Intern at Etsy and Co-Founder of AloAngels</h3>
 
 - 🔭 I’m currently working on [AloAngels](https://www.aloangels.me/)
 
